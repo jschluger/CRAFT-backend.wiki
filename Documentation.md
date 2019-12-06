@@ -32,8 +32,8 @@ See other possible configurations for the flask application in [the official fla
 * **Description**: Get a list of the top k most likely to derail conversations based rankings computed during the latest update occuring before time t. Does not require running CRAFT at the time a request is made. If there are less than k conversations stored in the list of computed rankings, reply with all the conversations available. 
 * **Intended Use**: To send previously computed CRAFT rankings to a client; e.g., for the demo, the front end will request this endpoint every time the webpage is loaded. 
 * **Parameters**: 
- * `k`: integer number of conversations to return. If k=-1, return all conversations. If k is not provided, return the top 20 conversations.
- * `t`: integer UNIX time specifying which update to return results from. Will return results from the latest update which occurred before t. If t is not provided, return results from the most recent update.
+  * `k`: integer number of conversations to return. If k=-1, return all conversations. If k is not provided, return the top 20 conversations.
+  * `t`: integer UNIX time specifying which update to return results from. Will return results from the latest update which occurred before t. If t is not provided, return results from the most recent update.
 * **Returns**: json in the following form:
 ```
 {‘when’: <UNIX time of update used to supply data>,
